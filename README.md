@@ -12,9 +12,6 @@ website hosting, and AWS access management.
 ## Live Deployment
 
 Hosted using Amazon S3 Static Website Hosting.
-http://aditi-portfolio-2026-demo.s3-website.ap-south-1.amazonaws.com/index.html
-
-Note: The S3 website endpoint uses HTTP.
 
 ## Technologies Used
 
